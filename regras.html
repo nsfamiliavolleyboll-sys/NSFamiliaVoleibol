@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regras Oficiais do Voleibol - N&S Família Voleibol</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    :root{--bg:#f7f9fc;--card:#ffffff;--accent:#dc2626;--muted:#6b7280}
+    .rules-container { max-width: 980px; margin: 0 auto; padding: 20px; }
+    .rules-header { text-align: center; margin-bottom: 30px; }
+    .rules-header h1 { color: #1e293b; margin-bottom: 10px; }
+    .rules-nav { margin: 20px 0; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+    .rules-nav a { 
+      display: inline-block; 
+      padding: 8px 12px; 
+      border-radius: 8px; 
+      text-decoration: none; 
+      color: var(--accent); 
+      background: rgba(220, 38, 38, 0.1);
+      font-size: 0.9rem;
+      transition: all 0.3s ease;
+    }
+    .rules-nav a:hover { 
+      background: var(--accent); 
+      color: white; 
+    }
+    .rule-card { 
+      background: white; 
+      border-radius: 12px; 
+      padding: 20px; 
+      margin-bottom: 20px; 
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      border-left: 4px solid var(--accent);
+    }
+    .rule-card h2 { 
+      color: #1e293b; 
+      margin-top: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .rule-card h2 .toggle {
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-weight: normal;
+    }
+    .rule-card ul {
+      padding-left: 20px;
+      margin: 10px 0 0 0;
+    }
+    .rule-card li {
+      margin-bottom: 8px;
+      line-height: 1.5;
+    }
+    .note {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin: 10px 0;
+      font-style: italic;
+    }
+    details {
+      margin: 15px 0;
+    }
+    summary {
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--accent);
+    }
+    .glossary {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 15px;
+    }
+    .badge {
+      background: rgba(220, 38, 38, 0.1);
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+    }
+    footer {
+      margin-top: 30px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    @media (max-width: 768px) {
+      .rules-nav {
+        flex-direction: column;
+        align-items: center;
+      }
+      .rules-nav a {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header class="navbar" aria-label="Cabeçalho principal">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="WhatsApp Image 2025-09-21 at 13.18.55.jpg" alt="Logo N&S Voleibol" class="header-logo-img" />
+            </a>
+            <nav class="nav-menu" id="nav-menu" aria-label="Menu principal">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="informacoes.html" class="nav-link">Informações</a>
+                <a href="treinamento.html" class="nav-link">Treinamento</a>
+                <a href="regras.html" class="nav-link active">Regras</a>
+                <a href="#videos" class="nav-link">Vídeos</a>
+                <a href="times.html" class="nav-link">Divisão de Times</a>
+                <a href="ingles.html" class="nav-link">Aprender Inglês</a>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="rules-container">
+        <header class="rules-header">
+            <h1>Regras Oficiais do Voleibol</h1>
+            <p>Conheça as regras oficiais e torne-se um(a) expert no esporte!</p>
+        </header>
+
+        <nav class="rules-nav">
+            <a href="#estrutura">1. Estrutura</a>
+            <a href="#quadra">2. Quadra</a>
+            <a href="#rotacao">3. Rotação</a>
+            <a href="#saca">4. Saque</a>
+            <a href="#toques">5. Toques</a>
+            <a href="#ataque">6. Ataque</a>
+            <a href="#bloqueio">7. Bloqueio</a>
+            <a href="#defesa">8. Defesa</a>
+            <a href="#faltas">9. Faltas</a>
+            <a href="#arbitragem">10. Arbitragem</a>
+            <a href="#intervalos">11. Intervalos</a>
+            <a href="#criterios">12. Critérios</a>
+        </nav>
+
+        <!-- Estrutura -->
+        <section id="estrutura" class="rule-card">
+            <h2>1. Estrutura da Partida <span class="toggle">Seção detalhada</span></h2>
+            <p class="note">Resumo das regras de disputa, sets e pontuação.</p>
+            <ul>
+                <li>Cada equipe joga com <strong>6 jogadores</strong> em quadra (3 na frente e 3 atrás).</li>
+                <li>A partida é normalmente disputada em melhor de <strong>5 sets</strong> (melhor de cinco).</li>
+                <li>Os 4 primeiros sets vão até <strong>25 pontos</strong> com diferença mínima de 2 pontos.</li>
+                <li>O 5º set (tie-break) vai até <strong>15 pontos</strong>, também com diferença mínima de 2 pontos.</li>
+                <li>Sistema de pontuação <em>rally point</em>: todo saque resulta em ponto, independentemente de quem sacou.</li>
+            </ul>
+        </section>
+
+        <!-- Quadra -->
+        <section id="quadra" class="rule-card">
+            <h2>2. Quadra e Equipamentos <span class="toggle">Medidas e especificações</span></h2>
+            <ul>
+                <li>Dimensões oficiais da quadra: <strong>18 m</strong> de comprimento por <strong>9 m</strong> de largura.</li>
+                <li>Zona de ataque: faixa de <strong>3 metros</strong> a partir da rede (linha de ataque).</li>
+                <li>Altura da rede: <strong>2,43 m</strong> (masculino) e <strong>2,24 m</strong> (feminino).</li>
+                <li>Bola oficial: circunferência de <strong>65–67 cm</strong> e peso entre <strong>260–280 g</strong>.</li>
+                <li>Antenas: definem os limites laterais acima da rede — a bola não pode tocar a antena.</li>
+            </ul>
+        </section>
+
+        <!-- Rotação -->
+        <section id="rotacao" class="rule-card">
+            <h2>3. Início e Rotação <span class="toggle">Como iniciar e rotacionar</span></h2>
+            <ul>
+                <li>O jogo começa com o <strong>saque</strong>. A equipe que ganha o rally e obtém o saque realiza a rotação.</li>
+                <li>A rotação é realizada no sentido horário e deve ocorrer <strong>imediatamente</strong> quando a equipe ganha o direito ao saque.</li>
+                <li>Cada jogador deve respeitar sua posição inicial (ordem de rodízio) no momento do saque; erros geram penalidade.</li>
+            </ul>
+        </section>
+
+        <!-- Saque -->
+        <section id="saca" class="rule-card">
+            <h2>4. Saque <span class="toggle">Tipos e faltas</span></h2>
+            <p class="note">Regras para execução do saque, tipos permitidos e infrações.</p>
+            <details>
+                <summary>Regras gerais do saque</summary>
+                <ul>
+                    <li>O saque deve ser executado atrás da <strong>linha de fundo</strong> da quadra.</li>
+                    <li>A bola deve ser lançada ao ar (ou colocada em posição) antes do golpe; saques com auxílio de suporte são proibidos.</li>
+                    <li>O saque pode tocar a rede, desde que ultrapasse para o lado adversário — caso contrário, é falta.</li>
+                    <li>É permitido qualquer tipo de saque (flutuante, viagem, por baixo) desde que respeitadas as regras básicas.</li>
+                    <li>Faltas: pisar a linha de fundo durante a execução, sacar para fora, ou não cruzar a rede.</li>
+                </ul>
+            </details>
+            <details>
+                <summary>Tipos de saque (resumo)</summary>
+                <ul>
+                    <li><strong>Saque por cima (overhand)</strong>: geralmente mais potente e com efeito.</li>
+                    <li><strong>Saque por baixo (underhand)</strong>: usado por iniciantes ou em circunstâncias específicas.</li>
+                    <li><strong>Saque viagem</strong>: saque por cima com impulso e rotação do corpo; comum em níveis avançados.</li>
+                </ul>
+            </details>
+        </section>
+
+        <!-- Toques -->
+        <section id="toques" class="rule-card">
+            <h2>5. Toques na Bola <span class="toggle">Limites e comportamentos</span></h2>
+            <ul>
+                <li>Cada equipe tem direito a <strong>no máximo 3 toques</strong> para devolver a bola.</li>
+                <li>Um mesmo jogador não pode executar dois toques consecutivos, exceto caso ocorra um bloqueio e a sequência permita o segundo toque.</li>
+                <li>A bola pode ser tocada com qualquer parte do corpo, contanto que o contato seja <strong>limpo</strong> (sem segurar ou conduzir).</li>
+                <li>Toques de dedos em passes (manchete) exigem movimentos contínuos, evitando interrupções que configurem condução.</li>
+            </ul>
+        </section>
+
+        <!-- Ataque -->
+        <section id="ataque" class="rule-card">
+            <h2>6. Ataque <span class="toggle">Regras para o ataque</span></h2>
+            <ul>
+                <li>Jogadores da <strong>linha da frente</strong> podem atacar de qualquer posição na quadra.</li>
+                <li>Jogadores da <strong>linha de trás</strong> só podem realizar ataques se o ponto de contato ocorrer <strong>atrás da linha de 3 metros</strong>.</li>
+                <li>O atacante não pode tocar a antena nem invadir a quadra adversária por cima da rede com parte do corpo que interfira no adversário.</li>
+                <li>Se a bola resultar em toque simultâneo entre bloqueio e ataque, a contagem de toques pode variar conforme a sequência futebolística do lance — a regra do bloqueio específico se aplica.</li>
+            </ul>
+        </section>
+
+        <!-- Bloqueio -->
+        <section id="bloqueio" class="rule-card">
+            <h2>7. Bloqueio <span class="toggle">O que é permitido</span></h2>
+            <ul>
+                <li>Apenas jogadores da linha de frente podem efetuar bloqueio.</li>
+                <li>O bloqueio <strong>não</strong> conta como um dos três toques da equipe.</li>
+                <li>É permitido que o bloqueador ultrapasse a rede com as mãos, desde que não impeça ou toque a mão do adversário no momento do ataque.</li>
+                <li>Bloqueios feitos acima da rede não tornam possível o segundo toque consecutivo ilegal — regras de sequência devem ser observadas.</li>
+            </ul>
+        </section>
+
+        <!-- Defesa -->
+        <section id="defesa" class="rule-card">
+            <h2>8. Defesa <span class="toggle">Recepção, líbero e posicionamento</span></h2>
+            <ul>
+                <li>Recepções e defesas devem ser executadas sem <strong>segurar</strong> a bola ou conduzi-la.</li>
+                <li>Defesas com o pé são permitidas, desde que o toque seja limpo e não constitua condução.</li>
+                <li><strong>Líbero</strong>: jogador especializado em defesa que usa uniforme de cor diferente e possui regras específicas:</li>
+                <ul>
+                    <li>Não pode sacar, atacar a bola acima da altura do topo da rede ou bloquear.</li>
+                    <li>Pode substituir qualquer jogador da linha de trás sem limite de trocas (substituições especiais).</li>
+                </ul>
+            </ul>
+        </section>
+
+        <!-- Faltas -->
+        <section id="faltas" class="rule-card">
+            <h2>9. Faltas Comuns <span class="toggle">Infrações e exemplos</span></h2>
+            <ul>
+                <li><strong>Toque duplo</strong>: jogador toca a bola duas vezes consecutivas de forma ilícita.</li>
+                <li><strong>Quatro toques</strong>: a equipe excede o limite de 3 toques antes de devolver a bola.</li>
+                <li><strong>Condução</strong>: segurar, empurrar ou carregar a bola em vez de golpeá-la.</li>
+                <li><strong>Invasão</strong>: ultrapassar totalmente a linha central com o corpo, afetando o jogo adversário.</li>
+                <li><strong>Toque na rede</strong>: tocar a rede com qualquer parte do corpo durante a ação (obs.: cabelo ou roupas que toquem sem interferir geralmente não são marcados).</li>
+                <li><strong>Posição incorreta</strong>: erro de rodízio ou posicionamento no momento do saque.</li>
+            </ul>
+        </section>
+
+        <!-- Arbitragem -->
+        <section id="arbitragem" class="rule-card">
+            <h2>10. Arbitragem <span class="toggle">Funções e responsabilidades</span></h2>
+            <ul>
+                <li><strong>Árbitro principal</strong>: conduz o jogo a partir da cadeira elevada e toma decisões finais sobre jogadas e infrações.</li>
+                <li><strong>Árbitro auxiliar</strong>: posicionado no lado oposto, confirma rodízios, toques na rede e marcações de linha na rede.</li>
+                <li><strong>Juízes de linha</strong>: indicam se a bola caiu dentro ou fora da quadra, além de auxiliar em invasões.</li>
+                <li><strong>Anotador</strong>: registra pontos, substituições, pedidos de tempo e outras informações oficiais do jogo.</li>
+            </ul>
+        </section>
+
+        <!-- Intervalos -->
+        <section id="intervalos" class="rule-card">
+            <h2>11. Intervalos e Substituições <span class="toggle">Tempos e limites</span></h2>
+            <ul>
+                <li>Intervalo entre sets: <strong>3 minutos</strong> (tempo padrão).</li>
+                <li>Cada equipe tem direito a <strong>2 tempos técnicos</strong> de 30 segundos por set.</li>
+                <li>Substituições: até <strong>6 substituições</strong> por set por equipe (parâmetro oficial), exceto o líbero que possui regras especiais de substituição.</li>
+            </ul>
+        </section>
+
+        <!-- Critérios -->
+        <section id="criterios" class="rule-card">
+            <h2>12. Critérios de Vitória <span class="toggle">Como decidir o vencedor</span></h2>
+            <ul>
+                <li>Vence a equipe que conquistar <strong>3 sets</strong>.</li>
+                <li>Se houver empate em 2 a 2, joga-se o tie-break até <strong>15 pontos</strong>, com diferença mínima de 2 pontos.</li>
+                <li>Para todos os sets, é necessária uma diferença de <strong>2 pontos</strong> para encerrar o set.</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>Observação: Este conteúdo foi preparado com base nas regras oficiais do voleibol (formato didático). Para uso em competições oficiais, consulte a documentação da Federação Internacional de Voleibol (FIVB) para regras completas e atualizações.</p>
+            <div class="glossary">
+                <span class="badge">PT-BR</span>
+                <span class="badge">Regras Oficiais</span>
+                <span class="badge">Atualizado em 2025</span>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

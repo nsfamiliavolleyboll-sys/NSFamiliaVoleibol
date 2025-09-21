@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treinamento & Dicas - Voleibol Pro</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-volleyball-ball"></i>
+                <span>Voleibol Pro</span>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="informacoes.html" class="nav-link">Informações</a>
+                <a href="treinamento.html" class="nav-link active">Treinamento</a>
+                <a href="regras.html" class="nav-link">Regras</a>
+                <a href="videos.html" class="nav-link">Vídeos</a>
+                <a href="times.html" class="nav-link">Divisão de Times</a>
+                <a href="ingles.html" class="nav-link">Aprender Inglês</a>
+                <a href="institucional.html" class="nav-link">Institucional</a>
+            </div>
+            
+            <div class="nav-quick-access">
+                <a href="https://open.spotify.com/playlist/37i9dQZF1DX8S0uQvJ4gaa" target="_blank" class="quick-btn spotify">
+                    <i class="fab fa-spotify"></i>
+                    <span>Spotify</span>
+                </a>
+                <a href="ingles.html" class="quick-btn english">
+                    <i class="fas fa-book"></i>
+                    <span>Aprender Inglês</span>
+                </a>
+            </div>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=1200&h=600&fit=crop')"></div>
+        <div class="hero-content">
+            <h1>Treinamento & Dicas</h1>
+            <p>Evolua suas habilidades com programas de treinamento personalizados e dicas técnicas</p>
+        </div>
+    </section>
+
+    <!-- Level Selection -->
+    <section class="level-selection">
+        <div class="container">
+            <div class="section-header">
+                <h2>Escolha Seu Nível</h2>
+                <p>Programas personalizados para cada fase do seu desenvolvimento</p>
+            </div>
+
+            <div class="training-levels">
+                <button class="level-btn active" data-level="iniciante">
+                    <i class="fas fa-book"></i>
+                    <span>Iniciante</span>
+                </button>
+                <button class="level-btn" data-level="intermediario">
+                    <i class="fas fa-target"></i>
+                    <span>Intermediário</span>
+                </button>
+                <button class="level-btn" data-level="avancado">
+                    <i class="fas fa-trophy"></i>
+                    <span>Avançado</span>
+                </button>
+            </div>
+
+            <!-- Training Program -->
+            <div class="training-program">
+                <div class="program-header">
+                    <!-- Will be populated by JavaScript -->
+                </div>
+                <div class="workouts-grid">
+                    <!-- Will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Techniques Section -->
+    <section class="techniques-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Técnicas do Voleibol</h2>
+                <p>Domine cada técnica fundamental do voleibol com dicas detalhadas</p>
+            </div>
+
+            <div class="techniques-grid">
+                <div class="technique-card">
+                    <div class="technique-image" style="background-image: url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=300&fit=crop')">
+                        <div class="technique-overlay">
+                            <button class="play-btn">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="technique-content">
+                        <h3 class="technique-title">Saque</h3>
+                        <p class="technique-description">Aprenda diferentes tipos de saque e como executá-los corretamente</p>
+                        
+                        <div class="technique-tips">
+                            <h4 class="technique-section-title">
+                                <i class="fas fa-bolt"></i>
+                                Dicas Principais
+                            </h4>
+                            <ul class="technique-list">
+                                <li>Posicione-se corretamente atrás da linha de fundo</li>
+                                <li>Mantenha os olhos na bola durante todo o movimento</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="technique-exercises">
+                            <h4 class="technique-section-title">
+                                <i class="fas fa-target"></i>
+                                Exercícios
+                            </h4>
+                            <ul class="technique-list">
+                                <li>Saque com bola parada (10 repetições)</li>
+                                <li>Saque com movimento (15 repetições)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="technique-card">
+                    <div class="technique-image" style="background-image: url('https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=400&h=300&fit=crop')">
+                        <div class="technique-overlay">
+                            <button class="play-btn">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="technique-content">
+                        <h3 class="technique-title">Passe</h3>
+                        <p class="technique-description">Domine a técnica de passe, base de todo o jogo</p>
+                        
+                        <div class="technique-tips">
+                            <h4 class="technique-section-title">
+                                <i class="fas fa-bolt"></i>
+                                Dicas Principais
+                            </h4>
+                            <ul class="technique-list">
+                                <li>Mantenha os braços estendidos e unidos</li>
+                                <li>Use as pernas para amortecer o impacto</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="technique-exercises">
+                            <h4 class="technique-section-title">
+                                <i class="fas fa-target"></i>
+                                Exercícios
+                            </h4>
+                            <ul class="technique-list">
+                                <li>Passe com parceiro (20 repetições)</li>
+                                <li>Passe contra parede (15 repetições)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="technique-card">
+                    <div class="technique-image" style="background-image: url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=400&h=300&fit=crop')">
+                        <div class="technique-overlay">
+                            <button class="play-btn">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="technique-content">
+                        <h3 class="technique-title">Levantamento</h3>
+                        <p class="technique-description">Desenvolva a precisão e timing do levantamento</p>
+                        
+                        <div class="technique-tips">
+                            <h4 class="technique-section-title">
+                                <i class="fas fa-bolt"></i>
+                                Dicas Principais
+                            </h4>
+                            <ul class="technique-list">
+                                <li>Posicione-se rapidamente sob a bola</li>
+                                <li>Use os dedos para controlar a direção</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="technique-exercises">
+                            <h4 class="technique-section-title">
+                                <i class="fas fa-target"></i>
+                                Exercícios
+                            </h4>
+                            <ul class="technique-list">
+                                <li>Levantamento parado (15 repetições)</li>
+                                <li>Levantamento em movimento (20 repetições)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="technique-card">
+                    <div class="technique-image" style="background-image: url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=300&fit=crop')">
+                        <div class="technique-overlay">
+                            <button class="play-btn">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="technique-content">
+                        <h3 class="technique-title">Ataque</h3>
+                        <p class="technique-description">Aprenda a finalizar pontos com eficiência</p>
+                        
+                        <div class="technique-tips">
+                            <h4 class="technique-section-title">
+                                <i class="fas fa-bolt"></i>
+                                Dicas Principais
+                            </h4>
+                            <ul class="technique-list">
+                                <li>Aproxime-se com velocidade</li>
+                                <li>Salte no momento certo</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="technique-exercises">
+                            <h4 class="technique-section-title">
+                                <i class="fas fa-target"></i>
+                                Exercícios
+                            </h4>
+                            <ul class="technique-list">
+                                <li>Ataque contra bloqueio (20 repetições)</li>
+                                <li>Ataque com diferentes ângulos (25 repetições)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="technique-card">
+                    <div class="technique-image" style="background-image: url('https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=400&h=300&fit=crop')">
+                        <div class="technique-overlay">
+                            <button class="play-btn">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="technique-content">
+                        <h3 class="technique-title">Bloqueio</h3>
+                        <p class="technique-description">Domine a arte de interceptar ataques</p>
+                        
+                        <div class="technique-tips">
+                            <h4 class="technique-section-title">
+                                <i class="fas fa-bolt"></i>
+                                Dicas Principais
+                            </h4>
+                            <ul class="technique-list">
+                                <li>Posicione-se próximo à rede</li>
+                                <li>Salte no momento exato</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="technique-exercises">
+                            <h4 class="technique-section-title">
+                                <i class="fas fa-target"></i>
+                                Exercícios
+                            </h4>
+                            <ul class="technique-list">
+                                <li>Bloqueio parado (15 repetições)</li>
+                                <li>Bloqueio em movimento (20 repetições)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="technique-card">
+                    <div class="technique-image" style="background-image: url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=400&h=300&fit=crop')">
+                        <div class="technique-overlay">
+                            <button class="play-btn">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="technique-content">
+                        <h3 class="technique-title">Defesa</h3>
+                        <p class="technique-description">Desenvolva a capacidade de salvar bolas difíceis</p>
+                        
+                        <div class="technique-tips">
+                            <h4 class="technique-section-title">
+                                <i class="fas fa-bolt"></i>
+                                Dicas Principais
+                            </h4>
+                            <ul class="technique-list">
+                                <li>Mantenha-se sempre em posição de prontidão</li>
+                                <li>Use o antebraço para defender</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="technique-exercises">
+                            <h4 class="technique-section-title">
+                                <i class="fas fa-target"></i>
+                                Exercícios
+                            </h4>
+                            <ul class="technique-list">
+                                <li>Defesa de bolas baixas (20 repetições)</li>
+                                <li>Defesa em mergulho (15 repetições)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Physical Benefits -->
+    <section class="benefits-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Benefícios do Treinamento</h2>
+                <p>Como o treinamento de voleibol pode transformar sua vida</p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Condicionamento Físico</h3>
+                    <ul>
+                        <li>Melhora a capacidade cardiovascular</li>
+                        <li>Fortalece músculos do core</li>
+                        <li>Aumenta a resistência muscular</li>
+                        <li>Melhora a coordenação motora</li>
+                    </ul>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Desenvolvimento Mental</h3>
+                    <ul>
+                        <li>Melhora a concentração</li>
+                        <li>Desenvolve pensamento estratégico</li>
+                        <li>Aumenta a capacidade de decisão</li>
+                        <li>Fortalece a disciplina</li>
+                    </ul>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Benefícios Sociais</h3>
+                    <ul>
+                        <li>Promove trabalho em equipe</li>
+                        <li>Desenvolve liderança</li>
+                        <li>Melhora a comunicação</li>
+                        <li>Cria laços de amizade</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- English Learning Integration -->
+    <section class="english-integration">
+        <div class="container">
+            <div class="english-content">
+                <h2>Aprenda Termos de Treinamento em Inglês</h2>
+                <p>Expanda seu vocabulário técnico enquanto melhora suas habilidades</p>
+                
+                <div class="terms-grid">
+                    <div class="term-card">
+                        <div class="term-pt">Treino</div>
+                        <div class="term-en">Training</div>
+                    </div>
+                    <div class="term-card">
+                        <div class="term-pt">Exercício</div>
+                        <div class="term-en">Exercise</div>
+                    </div>
+                    <div class="term-card">
+                        <div class="term-pt">Repetições</div>
+                        <div class="term-en">Reps</div>
+                    </div>
+                    <div class="term-card">
+                        <div class="term-pt">Aquecimento</div>
+                        <div class="term-en">Warm-up</div>
+                    </div>
+                    <div class="term-card">
+                        <div class="term-pt">Alongamento</div>
+                        <div class="term-en">Stretching</div>
+                    </div>
+                    <div class="term-card">
+                        <div class="term-pt">Condicionamento</div>
+                        <div class="term-en">Conditioning</div>
+                    </div>
+                    <div class="term-card">
+                        <div class="term-pt">Técnica</div>
+                        <div class="term-en">Technique</div>
+                    </div>
+                    <div class="term-card">
+                        <div class="term-pt">Performance</div>
+                        <div class="term-en">Performance</div>
+                    </div>
+                </div>
+                
+                <a href="ingles.html" class="btn-primary">
+                    <i class="fas fa-book"></i>
+                    <span>Curso Completo de Inglês</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-volleyball-ball"></i>
+                        <span>Voleibol Pro</span>
+                    </div>
+                    <p>Sua plataforma completa para aprender, treinar e evoluir no voleibol.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="informacoes.html">Informações</a></li>
+                        <li><a href="treinamento.html">Treinamento</a></li>
+                        <li><a href="regras.html">Regras do Voleibol</a></li>
+                        <li><a href="videos.html">Vídeos</a></li>
+                        <li><a href="times.html">Divisão de Times</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>clebernobia@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+55 (11) 99999-9999</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Voleibol Pro. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="pages.js"></script>
+</body>
+</html>

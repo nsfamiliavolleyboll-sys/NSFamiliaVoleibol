@@ -1,0 +1,91 @@
+/* N&S Família Voleibol - Paleta de Cores */
+
+:root {
+    /* Cores Principais do Logo */
+    --primary-red: #dc2626;
+    --primary-red-dark: #b91c1c;
+    --primary-red-darker: #991b1b;
+    
+    /* Cores Secundárias */
+    --gold: #fbbf24;
+    --gold-dark: #f59e0b;
+    --black: #1a1a1a;
+    --dark-gray: #2d2d2d;
+    --white: #ffffff;
+    
+    /* Cores Neutras */
+    --gray-50: #f9fafb;
+    --gray-100: #f3f4f6;
+    --gray-200: #e5e7eb;
+    --gray-300: #d1d5db;
+    --gray-400: #9ca3af;
+    --gray-500: #6b7280;
+    --gray-600: #4b5563;
+    --gray-700: #374151;
+    --gray-800: #1f2937;
+    --gray-900: #111827;
+    
+    /* Cores de Ação */
+    --success: #10b981;
+    --warning: #f59e0b;
+    --error: #ef4444;
+    --info: #3b82f6;
+    
+    /* Gradientes */
+    --gradient-primary: linear-gradient(135deg, var(--primary-red) 0%, var(--primary-red-dark) 100%);
+    --gradient-dark: linear-gradient(135deg, var(--black) 0%, var(--dark-gray) 100%);
+    --gradient-gold: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+    
+    /* Sombras */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    
+    /* Sombras Coloridas */
+    --shadow-primary: 0 4px 15px rgba(220, 38, 38, 0.3);
+    --shadow-primary-hover: 0 10px 25px rgba(220, 38, 38, 0.4);
+    --shadow-gold: 0 4px 15px rgba(251, 191, 36, 0.3);
+    
+    /* Bordas */
+    --border-radius: 8px;
+    --border-radius-lg: 12px;
+    --border-radius-xl: 16px;
+    --border-radius-full: 9999px;
+    
+    /* Transições */
+    --transition: all 0.3s ease;
+    --transition-fast: all 0.2s ease;
+    --transition-slow: all 0.5s ease;
+}
+
+/* Classes Utilitárias de Cores */
+.text-primary { color: var(--primary-red) !important; }
+.text-primary-dark { color: var(--primary-red-dark) !important; }
+.text-gold { color: var(--gold) !important; }
+.text-black { color: var(--black) !important; }
+.text-white { color: var(--white) !important; }
+
+.bg-primary { background-color: var(--primary-red) !important; }
+.bg-primary-dark { background-color: var(--primary-red-dark) !important; }
+.bg-gold { background-color: var(--gold) !important; }
+.bg-black { background-color: var(--black) !important; }
+.bg-white { background-color: var(--white) !important; }
+
+.bg-gradient-primary { background: var(--gradient-primary) !important; }
+.bg-gradient-dark { background: var(--gradient-dark) !important; }
+.bg-gradient-gold { background: var(--gradient-gold) !important; }
+
+.border-primary { border-color: var(--primary-red) !important; }
+.border-gold { border-color: var(--gold) !important; }
+
+/* Classes de Sombra */
+.shadow-primary { box-shadow: var(--shadow-primary) !important; }
+.shadow-primary-hover:hover { box-shadow: var(--shadow-primary-hover) !important; }
+.shadow-gold { box-shadow: var(--shadow-gold) !important; }
+
+/* Classes de Transição */
+.transition { transition: var(--transition) !important; }
+.transition-fast { transition: var(--transition-fast) !important; }
+.transition-slow { transition: var(--transition-slow) !important; }
